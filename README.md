@@ -4,6 +4,6 @@ Analisis Perbandingan Algoritma KNN dan Naive Bayes Untuk Memprediksi Penyakit J
 
 Anggota 1 : Adel Zamalya - Varian 1
 Anggota 2 : Adam Fadli - Varian 2
-Anngota 3 : Rifa'ah Fatihatu Sa'adah - Varian 3
+Anggota 3 : Rifa'ah Fatihatu Sa'adah - Varian 3
 
 Link Drive : https://drive.google.com/drive/folders/1tU2aVIGADilnwrrSImgcOPdupNRD4ZQH
