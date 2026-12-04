@@ -1,6 +1,0 @@
-Age,Sex,ChestPainType,RestingBP,Cholesterol,FastingBS,RestingECG,MaxHR,ExerciseAngina,Oldpeak,ST_Slope,y_aktual,y_prediksi_colab
-46,M,ASY,115.0,,0,Normal,113,Y,1.5,Flat,1,1
-58,M,NAP,132.0,224.0,0,LVH,173,N,3.2,Up,1,0
-60,M,ASY,125.0,258.0,0,LVH,141,Y,2.8,Flat,1,1
-49,M,NAP,120.0,188.0,0,Normal,139,N,2.0,Flat,1,1
-39,F,NAP,138.0,220.0,0,Normal,152,N,0.0,Flat,0,0
