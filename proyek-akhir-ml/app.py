@@ -53,9 +53,10 @@ def format_value(kolom, value):
 
 @st.cache_resource
 def muat_artefak():
-    """Dimuat satu kali saja selama aplikasi hidup, bukan setiap interaksi."""
-    model = joblib.load('model_terpilih.joblib')
-    with open('metadata.json', encoding='utf-8') as f:
+    """Dimuat satu kali saja selama aplikasi berjalan."""
+    folder = Path(__file__).parent
+    model = joblib.load(folder / 'model_terpilih.joblib')
+    with open(folder / 'metadata.json', encoding='utf-8') as f:
         meta = json.load(f)
     return model, meta
 
